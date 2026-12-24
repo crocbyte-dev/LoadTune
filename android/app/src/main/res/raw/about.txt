@@ -27,6 +27,9 @@ Tap Stop sharing in the phone app, or Stop in its notification. Closing the phon
 # I hear nothing on the PC
 Check that the phone's music is playing and that the volume in the PC window isn't at zero. The ring on the phone app's record moves when music gets through. If it doesn't, that app doesn't allow its sound to be captured.
 
+# Why don't Spotify or Netflix work?
+Android lets each app decide whether others may capture its sound. Spotify blocks it, and so do most film and TV apps, so Loadtune only gets silence from them. YouTube works. To check another app, play something in it and watch the ring on the phone app's record: if it moves, that app works.
+
 # Why is there a short delay?
 The PC keeps about a third of a second of music ready so it doesn't stutter. That's fine for music, but video on the phone will be out of step with the sound.
 

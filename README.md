@@ -63,7 +63,9 @@ If the PC can't find the phone, start it with the phone's IP address: `loadtune 
 - **There's a delay of about a third of a second.** That's fine for music, but video on the phone will be
   out of step.
 - **The phone uses more battery and gets a little warm,** more so with a hotspot or USB tethering.
-- **Some apps don't allow their sound to be captured.** The phone app tells you when it hears nothing.
+- **Spotify doesn't work.** It blocks other apps from capturing its sound, and so do most film and TV apps,
+  such as Netflix. Loadtune respects that. YouTube works. To check another app, play something in it: if
+  the ring on the phone app's record moves, it works.
 
 More answers are in the app, under **About**. How it all works, how to build it, and the protocol are in
 [docs/DETAILS.md](docs/DETAILS.md).

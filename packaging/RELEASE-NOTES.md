@@ -18,6 +18,8 @@ You need the app on both the phone and the PC.
 
 - When Android asks what to share, choose a single app, then Loadtune. Otherwise Snapchat and some other
   apps may say you're screen recording.
+- Spotify doesn't work, because it blocks other apps from capturing its sound. Most film and TV apps do the
+  same. YouTube works.
 - There's a slight loss in quality, and a delay of about a third of a second.
 - This is the first Windows version. If something doesn't work, please open an issue.
 
