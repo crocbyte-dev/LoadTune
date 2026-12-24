@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quick Settings tile and notification: the record and its arm, in one colour. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:pathData="M4.5,14a5,5 0,1 1,10 0a5,5 0,1 1,-10 0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8.5,14a1,1 0,1 1,2 0a1,1 0,1 1,-2 0z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20.5,4V15L17.5,19" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18.5,4a2,2 0,1 1,4 0a2,2 0,1 1,-4 0z" />
+</vector>

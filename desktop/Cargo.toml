@@ -1,0 +1,41 @@
+[package]
+name = "loadtune"
+version = "1.0.0"
+edition = "2021"
+description = "Plays audio streamed from the Loadtune Android app over Wi-Fi or USB"
+authors = ["Crocbyte"]
+license = "GPL-3.0-only"
+repository = "https://github.com/crocbyte-dev/Loadtune"
+
+[dependencies]
+cpal = "0.15"
+# Pairing and encryption (see src/pairing.rs).
+chacha20poly1305 = { version = "0.10", default-features = false }
+getrandom = "0.2"
+hkdf = "0.12"
+p256 = { version = "0.13", default-features = false, features = ["ecdh"] }
+sha2 = { version = "0.10", default-features = false }
+# The window (see src/ui.rs): plain pixels, no GPU or UI framework. Wayland and X11 libraries are
+# loaded at runtime, so one Linux build runs on both.
+ab_glyph = "0.2"
+# Song titles in other scripts use the computer's own fonts, mapped rather than loaded.
+memmap2 = "0.9"
+rustybuzz = "0.20"
+softbuffer = { version = "0.4", default-features = false, features = ["x11", "x11-dlopen", "wayland", "wayland-dlopen"] }
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }
+winit = { version = "0.30", default-features = false, features = ["rwh_06", "x11", "wayland", "wayland-dlopen", "wayland-csd-adwaita-notitle"] }
+
+[target.'cfg(windows)'.dependencies]
+# Network adapters (src/links.rs) and media keys (src/hotkeys.rs); the window comes from winit.
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_Networking_WinSock", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
+
+[build-dependencies]
+# The .exe's icon and version details.
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

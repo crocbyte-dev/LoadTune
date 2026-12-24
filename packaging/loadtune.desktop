@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Loadtune
+Comment=Play your phone's music in your PC's headphones
+Exec=loadtune
+Icon=loadtune
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupWMClass=Loadtune

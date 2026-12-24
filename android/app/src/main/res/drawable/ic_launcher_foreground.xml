@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A record and its arm, inside the middle that every launcher mask keeps. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#4D5A60"
+        android:pathData="M28.880000000000003,56.72a22.4,22.4 0,1 1,44.8 0a22.4,22.4 0,1 1,-44.8 0z" />
+    <path
+        android:fillColor="#0D1012"
+        android:pathData="M30.18,56.72a21.1,21.1 0,1 1,42.2 0a21.1,21.1 0,1 1,-42.2 0z" />
+    <path
+        android:strokeColor="#2B3236"
+        android:strokeWidth="1"
+        android:pathData="M35.68,56.72a15.6,15.6 0,1 1,31.2 0a15.6,15.6 0,1 1,-31.2 0z" />
+    <path
+        android:fillColor="#F0603A"
+        android:pathData="M43.08,56.72a8.2,8.2 0,1 1,16.4 0a8.2,8.2 0,1 1,-16.4 0z" />
+    <path
+        android:fillColor="#F1E8D6"
+        android:pathData="M49.28,56.72a2,2 0,1 1,4 0a2,2 0,1 1,-4 0z" />
+    <path
+        android:strokeColor="#F1E8D6"
+        android:strokeWidth="4.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M74.4,30.88V60.8L62.16,68.96" />
+    <path
+        android:fillColor="#F0603A"
+        android:pathData="M69.60000000000001,30.88a4.8,4.8 0,1 1,9.6 0a4.8,4.8 0,1 1,-9.6 0z" />
+</vector>

@@ -1,0 +1,37 @@
+Loadtune plays your phone's music in your PC's headphones, so your laptop doesn't need a music app or browser tab open. That leaves more memory for your game, and you can change songs on your phone, or from the PC, without leaving the game for a browser.
+
+# Why not just use a browser?
+A music site in a browser can use hundreds of megabytes of memory. The Loadtune PC app needs only a few, which helps most on laptops with little RAM. Your phone does the playing.
+
+# Does the music lose quality?
+Slightly. It's sent without extra compression, but Android hands it over in one fixed format, and the PC adjusts its speed by a tiny amount to stay in step. Most people won't hear it. Game mode changes the sound on purpose; turn it off for the original mix.
+
+# How do I control the music?
+Use your music app on the phone as usual, or the buttons in the PC window. On Windows, your keyboard's media keys work too.
+
+# My phone gets warm or drains quickly
+Some warmth is normal. The phone is playing music and sending it at the same time, its antennas make heat while they work, and on a cable it's charging too. A hotspot or USB tethering adds more, because the PC may use the phone for all its internet. To keep it cooler, put both on the same Wi-Fi with the hotspot and tethering off, turn the phone's screen off, and stop sharing when you're done.
+
+# Snapchat says I'm screen recording
+Loadtune never records your screen, but Android uses the same permission for sound and screen, so it can tell other apps the screen is being recorded. When you start sharing, choose a single app and then Loadtune, not the entire screen. Then Android only counts Loadtune's own screen as shared, and music from any app still comes through. On Android 14 and older there's no such choice; if an app complains there, stop sharing before you open it.
+
+# How do I use a USB cable?
+Connect a data cable and turn on USB tethering in the phone's settings. Loadtune switches to the cable by itself. Turn tethering off again when you finish.
+
+# How do I keep the PC's internet off my phone?
+Linux: turn on Use Wi-Fi for internet in the PC app's settings. Windows: open Network Connections and go to the phone's Properties. Open Internet Protocol Version 4, then Advanced, untick Automatic metric and enter 500.
+
+# How do I stop it completely?
+Tap Stop sharing in the phone app, or Stop in its notification. Closing the phone app alone keeps the music going, so you can use other apps. Sharing also stops by itself after 10 minutes without a PC.
+
+# I hear nothing on the PC
+Check that the phone's music is playing and that the volume in the PC window isn't at zero. The ring on the phone app's record moves when music gets through. If it doesn't, that app doesn't allow its sound to be captured.
+
+# Why is there a short delay?
+The PC keeps about a third of a second of music ready so it doesn't stutter. That's fine for music, but video on the phone will be out of step with the sound.
+
+# Is it private?
+Yes. You pair the phone and PC with a code, and the sound goes straight between them, encrypted. There's no account, and nothing is collected.
+
+# Can I share or change Loadtune?
+Yes. It's free software under the GNU General Public License, version 3, and comes with no warranty. If you share it, or something based on it, include the source code under the same licence, keep the credit to Crocbyte, and give changed versions their own name and logo. The source code and full terms are at github.com/crocbyte-dev/Loadtune.

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For themed icons: the same shapes in one colour, which the launcher tints. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="9"
+        android:pathData="M38.68,56.72a12.6,12.6 0,1 1,25.2 0a12.6,12.6 0,1 1,-25.2 0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.480000000000004,56.72a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M75.76,29.52V62.16L67.6,71.68" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.16000000000001,29.52a4.6,4.6 0,1 1,9.2 0a4.6,4.6 0,1 1,-9.2 0z" />
+</vector>
